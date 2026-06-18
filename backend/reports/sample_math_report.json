@@ -1,0 +1,101 @@
+{
+  "file_name": "sample_math.pdf",
+  "file_path": "sample_math.pdf",
+  "page_count": 1,
+  "detected_languages": [
+    "en"
+  ],
+  "document_type": "Research Paper",
+  "grammar_score": 0,
+  "spelling_score": 0,
+  "math_score": 75.0,
+  "formatting_score": 80.0,
+  "overall_score": 35.0,
+  "status": "FAIL",
+  "grammar_result": {
+    "score": 0,
+    "total_errors": 4,
+    "total_words": 93,
+    "error_rate": 4.301075268817205,
+    "errors": [
+      {
+        "file_type": "general_pdf",
+        "error_type": "spelling",
+        "original": "This",
+        "suggestion": "His",
+        "context": "cal Calculations and Analysis This document contains various mat"
+      },
+      {
+        "file_type": "general_pdf",
+        "error_type": "spelling",
+        "original": "validation",
+        "suggestion": "variation",
+        "context": " for testing the mathematical validation system. Basic Arithmetic: - 1"
+      },
+      {
+        "file_type": "general_pdf",
+        "error_type": "spelling",
+        "original": "This",
+        "suggestion": "His",
+        "context": "cal Calculations and Analysis This document contains various mat"
+      },
+      {
+        "file_type": "general_pdf",
+        "error_type": "spelling",
+        "original": "This",
+        "suggestion": "His",
+        "context": "cal Calculations and Analysis This document contains various mat"
+      }
+    ],
+    "result": "REVIEW",
+    "detail": "Grammar and spelling check needs review: 4 errors in 93 words (4.30%)"
+  },
+  "formatting_result": {
+    "score": 80.0,
+    "total_issues": 2,
+    "total_pages": 1,
+    "issue_rate": 2.0,
+    "issues": [
+      {
+        "file_type": "general_pdf",
+        "issue_type": "punctuation",
+        "description": "Possible missing punctuation in 2 sentences",
+        "severity": "minor",
+        "suggestion": "Review sentence endings for proper punctuation"
+      },
+      {
+        "file_type": "general_pdf",
+        "issue_type": "capitalization",
+        "description": "Possible inconsistent capitalization in headings",
+        "severity": "minor",
+        "suggestion": "Use consistent capitalization style for headings"
+      }
+    ],
+    "result": "PASS",
+    "detail": "Formatting check passed: 2 issues in 1 pages (2.00 issues/page)"
+  },
+  "math_result": {
+    "score": 75.0,
+    "total_calculations": 8,
+    "correct_calculations": 6,
+    "errors": [
+      {
+        "file_type": "general_pdf",
+        "expression": "333 + 5666 = 99999",
+        "given_result": 99999.0,
+        "expected_result": 5999.0,
+        "context": "8 * 7 = 56 -\n100 / 4 = 25 Complex Calculations: - 333 + 5666 = 99999 (This is incorrect) - 150 * 4 = 600 - 1000 / 25\n="
+      },
+      {
+        "file_type": "general_pdf",
+        "expression": "75 + 25 = 200",
+        "given_result": 200.0,
+        "expected_result": 100.0,
+        "context": "is incorrect) - 150 * 4 = 600 - 1000 / 25\n= 40 - 75 + 25 = 200 (This is incorrect, should be 100) The analysis s"
+      }
+    ],
+    "result": "FAIL",
+    "detail": "Mathematical validation failed: 6/8 calculations correct (75.0%)"
+  },
+  "analyzed_at": "2026-06-16T11:57:01.831649"
+}

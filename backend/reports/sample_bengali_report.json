@@ -1,0 +1,107 @@
+{
+  "file_name": "sample_bengali.pdf",
+  "file_path": "sample_bengali.pdf",
+  "page_count": 1,
+  "detected_languages": [
+    "no"
+  ],
+  "document_type": "General Document",
+  "grammar_score": 0,
+  "spelling_score": 0,
+  "math_score": 0,
+  "formatting_score": 80.0,
+  "overall_score": 20.0,
+  "status": "FAIL",
+  "grammar_result": {
+    "score": 0,
+    "total_errors": 7,
+    "total_words": 38,
+    "error_rate": 18.421052631578945,
+    "errors": [
+      {
+        "file_type": "general_pdf",
+        "error_type": "repetition",
+        "original": "nnnnn nnnnn",
+        "suggestion": "Remove repeated word",
+        "context": "nnnnn nnnnn nnn nnn nnnnn nnnnn nnn nnnnn"
+      },
+      {
+        "file_type": "general_pdf",
+        "error_type": "repetition",
+        "original": "nnn nnn",
+        "suggestion": "Remove repeated word",
+        "context": "nnnnn nnnnn nnn nnn nnnnn nnnnn nnn nnn"
+      },
+      {
+        "file_type": "general_pdf",
+        "error_type": "repetition",
+        "original": "nnnnn nnnnn",
+        "suggestion": "Remove repeated word",
+        "context": "nnnnn nnnnn nnn nnn nnnnn nnnnn nnn nnnnn"
+      },
+      {
+        "file_type": "general_pdf",
+        "error_type": "repetition",
+        "original": "nnnnn nnnnn",
+        "suggestion": "Remove repeated word",
+        "context": "nnnnn nnnnn nnn nnn nnnnn nnnnn nnn nnnnn"
+      },
+      {
+        "file_type": "general_pdf",
+        "error_type": "repetition",
+        "original": "nnnn nnnn",
+        "suggestion": "Remove repeated word",
+        "context": "nnnnn nnnnn nnn nnn nnnnn nnnnn nnn nnnn"
+      },
+      {
+        "file_type": "general_pdf",
+        "error_type": "repetition",
+        "original": "nnnn nnnn",
+        "suggestion": "Remove repeated word",
+        "context": "nnnnn nnnnn nnn nnn nnnnn nnnnn nnn nnnn"
+      },
+      {
+        "file_type": "general_pdf",
+        "error_type": "punctuation",
+        "original": "nnnnn nnnnn nnn nnn nnnnn nnnnn nnn nnnnnnnn nnnnn...",
+        "suggestion": "Add punctuation at end of sentence",
+        "context": "nnnnn nnnnn nnn nnn nnnnn nnnnn nnn nnnnnnnn nnnnn nn nnnnn nnnn nnnnn nnnnnn nnnnnnn nnnn nnn nnnnnnn nnn nnnn nnnnnnnnn nnn nnnnnnnn nnnnnnn nnnn nnnnn nnnnn nnnn nnnn nnnnnnnnnnnn nnnnn nnn nnnnnnnn nnn nnnnnn nnnnnnnnnnn nnnn nnnn"
+      }
+    ],
+    "result": "FAIL",
+    "detail": "Grammar and spelling check failed: 7 errors in 38 words (18.42%)"
+  },
+  "formatting_result": {
+    "score": 80.0,
+    "total_issues": 2,
+    "total_pages": 1,
+    "issue_rate": 2.0,
+    "issues": [
+      {
+        "file_type": "general_pdf",
+        "issue_type": "punctuation",
+        "description": "Possible missing punctuation in 1 sentences",
+        "severity": "minor",
+        "suggestion": "Review sentence endings for proper punctuation"
+      },
+      {
+        "file_type": "general_pdf",
+        "issue_type": "capitalization",
+        "description": "1 sentences start with lowercase",
+        "severity": "minor",
+        "suggestion": "Capitalize first letter of sentences"
+      }
+    ],
+    "result": "PASS",
+    "detail": "Formatting check passed: 2 issues in 1 pages (2.00 issues/page)"
+  },
+  "math_result": {
+    "score": 0,
+    "total_calculations": 0,
+    "correct_calculations": 0,
+    "errors": [],
+    "result": "REVIEW",
+    "detail": "No mathematical calculations found in the documents"
+  },
+  "analyzed_at": "2026-06-16T11:55:43.489398"
+}

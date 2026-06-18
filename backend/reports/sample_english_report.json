@@ -1,0 +1,115 @@
+{
+  "file_name": "sample_english.pdf",
+  "file_path": "sample_english.pdf",
+  "page_count": 1,
+  "detected_languages": [
+    "en"
+  ],
+  "document_type": "Technical Document",
+  "grammar_score": 0,
+  "spelling_score": 0,
+  "math_score": 60.0,
+  "formatting_score": 80.0,
+  "overall_score": 32.0,
+  "status": "FAIL",
+  "grammar_result": {
+    "score": 0,
+    "total_errors": 6,
+    "total_words": 120,
+    "error_rate": 5.0,
+    "errors": [
+      {
+        "file_type": "general_pdf",
+        "error_type": "spelling",
+        "original": "Sample",
+        "suggestion": "Ample",
+        "context": "Technical Report Sample This is a sample technical re"
+      },
+      {
+        "file_type": "general_pdf",
+        "error_type": "spelling",
+        "original": "This",
+        "suggestion": "His",
+        "context": "Technical Report Sample This is a sample technical report "
+      },
+      {
+        "file_type": "general_pdf",
+        "error_type": "spelling",
+        "original": "recieve",
+        "suggestion": "receive",
+        "context": "ntional errors: 1. Spelling: \"recieve\" instead of \"receive\" 2. Gram"
+      },
+      {
+        "file_type": "general_pdf",
+        "error_type": "spelling",
+        "original": "Math",
+        "suggestion": "Path",
+        "context": " is\" instead of \"There is\" 3. Math: 333 + 5666 = 99999 (incorrec"
+      },
+      {
+        "file_type": "general_pdf",
+        "error_type": "spelling",
+        "original": "spacing",
+        "suggestion": "pacing",
+        "context": ") 4. Formatting: Inconsistent spacing The objective of this documen"
+      },
+      {
+        "file_type": "general_pdf",
+        "error_type": "grammar",
+        "original": "Their is",
+        "suggestion": "Should be 'there is'",
+        "context": "ead of \"receive\" 2. Grammar: \"Their is\" instead of \"There is\" 3. Mat"
+      }
+    ],
+    "result": "REVIEW",
+    "detail": "Grammar and spelling check needs review: 6 errors in 120 words (5.00%)"
+  },
+  "formatting_result": {
+    "score": 80.0,
+    "total_issues": 2,
+    "total_pages": 1,
+    "issue_rate": 2.0,
+    "issues": [
+      {
+        "file_type": "general_pdf",
+        "issue_type": "punctuation",
+        "description": "Possible missing punctuation in 8 sentences",
+        "severity": "minor",
+        "suggestion": "Review sentence endings for proper punctuation"
+      },
+      {
+        "file_type": "general_pdf",
+        "issue_type": "capitalization",
+        "description": "Possible inconsistent capitalization in headings",
+        "severity": "minor",
+        "suggestion": "Use consistent capitalization style for headings"
+      }
+    ],
+    "result": "PASS",
+    "detail": "Formatting check passed: 2 issues in 1 pages (2.00 issues/page)"
+  },
+  "math_result": {
+    "score": 60.0,
+    "total_calculations": 5,
+    "correct_calculations": 3,
+    "errors": [
+      {
+        "file_type": "general_pdf",
+        "expression": "333 + 5666 = 99999",
+        "given_result": 99999.0,
+        "expected_result": 5999.0,
+        "context": "rammar: \"Their is\" instead of \"There is\" 3. Math:\n333 + 5666 = 99999 (incorrect, should be 5999) 4. Formatting: Incons"
+      },
+      {
+        "file_type": "general_pdf",
+        "expression": "25 + 75 = 200",
+        "given_result": 200.0,
+        "expected_result": 100.0,
+        "context": "* 3 = 150 (correct) - 1000 / 10 = 100 (correct) - 25 + 75 = 200 (incorrect, should\nbe 100) The system should iden"
+      }
+    ],
+    "result": "FAIL",
+    "detail": "Mathematical validation failed: 3/5 calculations correct (60.0%)"
+  },
+  "analyzed_at": "2026-06-16T11:53:15.387244"
+}
